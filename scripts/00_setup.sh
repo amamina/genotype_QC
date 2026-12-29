@@ -148,10 +148,8 @@ tree -L 3 ~/variant_analysis
 
 
 
-
-echo "============================================================"
 echo "Environment setup completed successfully!"
-echo "============================================================"
+
 
 ```
 
