@@ -99,7 +99,7 @@ median(biallelic_data$MAF)
 hist(
   biallelic_data$MAF,
   breaks = 50,
-  main = "Minor Allele Frequency Distribution - Chromosome 1",
+  main = "Minor Allele Frequency Distribution - Chromosome {}",
   xlab = "Minor Allele Frequency",
   ylab = "Number of Variants"
 )
@@ -112,7 +112,7 @@ hist(
 hist(
   biallelic_data$MAF[biallelic_data$MAF < 0.05],
   breaks = 50,
-  main = "Rare and Low-Frequency Variants - Chromosome 1",
+  main = "Rare and Low-Frequency Variants - Chromosome {}",
   xlab = "Minor Allele Frequency",
   ylab = "Number of Variants"
 )
@@ -124,7 +124,7 @@ hist(
 
 write.table(
   biallelic_data,
-  file = "//wsl.localhost/Ubuntu/home/amy/variant_analysis/results/chr1/chr1_baseline_maf.tsv",
+  file = "//wsl.localhost/Ubuntu/path/chr_baseline_maf.tsv",
   sep = "\t",
   row.names = FALSE,
   quote = FALSE
@@ -157,7 +157,7 @@ print(maf_summary)
 
 write.table(
   maf_summary,
-  file = "//wsl.localhost/Ubuntu/home/amy/variant_analysis/results/chr1/chr1_maf_summary.tsv",
+  file = "//wsl.localhost/Ubuntu/path/chr_maf_summary.tsv",
   sep = "\t",
   row.names = FALSE,
   quote = FALSE
