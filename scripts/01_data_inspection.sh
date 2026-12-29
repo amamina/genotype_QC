@@ -90,7 +90,29 @@ bcftools index -n "$VCF"
 
 
 
-# 10. GENERATE VCF STATISTICAL SUMMARY
+
+# 10. EXTRACT SUMMARY STATISTICS
+
+grep '^SN' \
+~/variant_analysis/processed_data/chr${CHR}/inspection/chr${CHR}_baseline_stats.txt
+
+
+
+# 11. INSPECT TRANSITION/TRANSVERSION STATISTICS
+
+grep '^TSTV' \
+~/variant_analysis/processed_data/chr${CHR}/inspection/chr${CHR}_baseline_stats.txt
+
+
+
+# 12. INSPECT INDEL STATISTICS
+
+grep '^IDD' \
+~/variant_analysis/processed_data/chr${CHR}/inspection/chr${CHR}_baseline_stats.txt
+
+
+
+# 13. GENERATE VCF STATISTICAL SUMMARY
 
 
 bcftools stats "$VCF" \
