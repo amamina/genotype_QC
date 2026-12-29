@@ -1,10 +1,9 @@
-# 00_setup.sh
+# 00. ENVIRONMENT SETUP AND SOFTWARE INSTALLATION
+
 
 #!/bin/bash
 
-# ============================================================
-# 00. ENVIRONMENT SETUP AND SOFTWARE INSTALLATION
-# ============================================================
+
 
 # Project: 1000 Genomes Phase 3 Genotype QC
 # Environment: Ubuntu 24.04 LTS on WSL2
