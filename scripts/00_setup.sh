@@ -72,6 +72,5 @@ tree -L 2 ~/bioinformatics
 
 
 
-echo "Bioinformatics environment setup completed."
 ```
 
