@@ -23,7 +23,7 @@
 
 
 
-# 1. SELECT CHROMOSOME
+# 1. Select Chromosome
 
 CHR <- 1
 
@@ -57,7 +57,7 @@ if (!file.exists(input_file)) {
 }
 
 
-# 3. IMPORT HWE RESULTS
+# 3. Import HWE Results
 
 
 hwe_data <- read.table(
@@ -84,8 +84,7 @@ if (!all(required_columns %in% colnames(hwe_data))) {
 }
 
 
-# 4. VALIDATE HWE P-VALUES
-
+# 4. Validate P-Values
 
 hwe_data$MIDP <- as.numeric(hwe_data$MIDP)
 
