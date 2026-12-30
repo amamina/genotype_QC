@@ -196,7 +196,8 @@ write.table(
 )
 
 
-# 8. VISUALIZATION: HWE P-VALUE DISTRIBUTION
+# 8. VISUALIZATION
+# HWE P-VALUE DISTRIBUTION
 
 
 png(
@@ -220,7 +221,8 @@ hist(
 dev.off()
 
 
-# 9. VISUALIZATION: HWE DEVIATION PLOT
+# 9. VISUALIZATION
+# HWE DEVIATION PLOT
 
 
 # Convert p-values to -log10 scale.
@@ -258,7 +260,8 @@ abline(
 dev.off()
 
 
-# 10. DISPLAY TOP 10 VARIANTS WITH SMALLEST P-VALUES
+
+# 10. Display Top10 variants with smallest P-values
 
 top_variants <- head(
   hwe_valid[order(hwe_valid$MIDP), ],
@@ -270,7 +273,7 @@ cat("\nTop 10 variants with smallest HWE p-values:\n")
 print(top_variants)
 
 
-# 11. FINAL CHECK
+# 11. Final check
 
 
 cat("\nHWE results analysis completed.\n")
