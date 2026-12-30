@@ -68,10 +68,7 @@ ls -lh "$HWE_REPORT"
 echo "First 10 lines of HWE report:"
 head -n 10 "$HWE_REPORT"
 
-# 7. COMPLETION MESSAGE
-
-echo "============================================================"
-echo "HWE analysis completed for chromosome ${CHR}."
+#---------------------------------------------------------------------------
 echo "Results saved in: ${RESULTS_DIR}"
 echo "No variants were filtered or removed."
-echo "============================================================"
+
