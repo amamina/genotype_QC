@@ -278,55 +278,6 @@ Large raw VCF files and intermediate genotype datasets are maintained separately
 
 The project follows a structured organization that separates input data, processed genotype files, analytical results and executable scripts.
 
-```text
-variant_analysis/
-│
-├── README.md
-│
-├── raw_data/
-│   ├── ALL.chr1....vcf.gz
-│   ├── ALL.chr1....vcf.gz.tbi
-│   ├── ALL.chr2....vcf.gz
-│   └── ...
-│
-├── processed_data/
-│   ├── chr1/
-│   │   ├── inspection/
-│   │   │   └── chr1_baseline_stats.txt
-│   │   │
-│   │   └── plink/
-│   │       ├── chr1.pgen
-│   │       ├── chr1.pvar
-│   │       └── chr1.psam
-│   │
-│   ├── chr2/
-│   ├── ...
-│   └── chr22/
-│
-├── results/
-│   ├── chr1/
-│   │   ├── chr1_baseline_missingness.smiss
-│   │   ├── chr1_baseline_missingness.vmiss
-│   │   ├── chr1_baseline_frequency.afreq
-│   │   ├── chr1_baseline_maf.tsv
-│   │   └── chr1_maf_summary.tsv
-│   │
-│   ├── chr2/
-│   ├── ...
-│   └── genome_wide/
-│
-├── scripts/
-│   ├── 00_setup.sh
-│   ├── 01_data_inspection.sh
-│   ├── 02_plink_conversion_and_missingness.sh
-│   ├── 03_allele_frequency.sh
-│   └── 04_maf_analysis.R
-│
-└── logs/
-```
-
-*Note: This is the intended project organization. Script names and directory contents may evolve as the workflow is expanded.*
-
 ---
 
 ## 7. Current Progress
