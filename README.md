@@ -3,7 +3,7 @@
 # Genotype Quality Control and Population Structure Analysis
 
 
-# Genotype Quality Control and Population Structure Analysis
+
 
 ![Project Status](https://img.shields.io/badge/Project-In%20Progress-orange?style=for-the-badge)
 ![Dataset](https://img.shields.io/badge/Dataset-1000%20Genomes%20Phase%203-blue?style=for-the-badge)
