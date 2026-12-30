@@ -2,7 +2,16 @@
 
 # Genotype Quality Control and Population Structure Analysis
 
-**Dataset:** 1000 Genomes Project – Phase 3  
+
+# Genotype Quality Control and Population Structure Analysis
+
+![Project Status](https://img.shields.io/badge/Project-In%20Progress-orange?style=for-the-badge)
+![Dataset](https://img.shields.io/badge/Dataset-1000%20Genomes%20Phase%203-blue?style=for-the-badge)
+![Analysis](https://img.shields.io/badge/Analysis-Genomics-purple?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Ubuntu%20%7C%20WSL2-lightgrey?style=for-the-badge)
+
+
+
 **Reference genome:** GRCh37 (b37)  
 **Genomic regions:** Autosomes 1–22  
 **Primary tools:** BCFtools, PLINK 2, R and Bash  
