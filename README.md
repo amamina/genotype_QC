@@ -15,8 +15,7 @@
 **Reference genome:** GRCh37 (b37)  
 **Genomic regions:** Autosomes 1–22  
 **Primary tools:** BCFtools, PLINK 2, R and Bash  
-**Analysis environment:** Ubuntu 24.04 LTS on Windows Subsystem for Linux 2 (WSL2)  
-**Project status:** In progress
+
 
 ---
 
