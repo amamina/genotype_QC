@@ -4,6 +4,7 @@
 # Definition of sets:
 # ID	[2]id	[3]tab-separated file names
 ID	0	ALL.chr1.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz
+
 # SN, Summary numbers:
 #   number of records   .. number of data rows in the VCF
 #   number of no-ALTs   .. reference-only sites, ALT is either "." or identical to REF
